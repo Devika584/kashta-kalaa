@@ -1,0 +1,52 @@
+# Gradle files
+.gradle
+build/
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+local.properties
+
+# Build artifacts
+bin/
+gen/
+out/
+
+# Kotlin/Java
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# Environment
+.env
+.env.local
+
+# Dependency directories
+libs/
+.m2/
+
+# OS files
+Thumbs.db
+.DS_Store
