@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kashta-Kala</string>
+    <string name="design_image">Design Image</string>
+    <string name="favorite">Favorite</string>
+    <string name="material_estimator">Material Estimator</string>
+    <string name="furniture_type">Furniture Type</string>
+    <string name="dimensions_feet">Dimensions (in feet)</string>
+    <string name="length_feet">Length (feet)</string>
+    <string name="width_feet">Width (feet)</string>
+    <string name="height_feet">Height (feet)</string>
+    <string name="wood_type">Wood Type</string>
+    <string name="calculate">Calculate</string>
+    <string name="calculation_results">Calculation Results</string>
+    <string name="proceed_to_quote">Proceed to Price Quote</string>
+    <string name="price_quote">Price Quote Generator</string>
+    <string name="customer_name">Customer Name</string>
+    <string name="material_cost_per_unit">Material Cost Per Unit (₹)</string>
+    <string name="labor_cost_per_unit">Labor Cost Per Unit (₹)</string>
+    <string name="labor_units">Labor Units (hours/days)</string>
+    <string name="notes">Additional Notes</string>
+    <string name="calculate_quote">Calculate Quote</string>
+    <string name="quote_summary">Quote Summary</string>
+    <string name="save_quote">Save Quote</string>
+    <string name="my_portfolio">My Portfolio</string>
+    <string name="add_photo">Add Photo</string>
+    <string name="portfolio_item">Portfolio Item</string>
+    <string name="delete">Delete</string>
+    <string name="design_catalog">Design Catalog</string>
+    <string name="saved_quotes">Saved Quotes</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_design_catalog"
+        android:icon="@drawable/ic_catalog"
+        android:title="@string/design_catalog" />
+    <item
+        android:id="@+id/nav_material_estimator"
+        android:icon="@drawable/ic_calculator"
+        android:title="@string/material_estimator" />
+    <item
+        android:id="@+id/nav_saved_quotes"
+        android:icon="@drawable/ic_quote"
+        android:title="@string/saved_quotes" />
+    <item
+        android:id="@+id/nav_portfolio"
+        android:icon="@drawable/ic_portfolio"
+        android:title="@string/my_portfolio" />
+</menu>
